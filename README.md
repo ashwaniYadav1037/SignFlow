@@ -2,7 +2,7 @@
 
 Recognize **100 isolated American Sign Language (ASL) signs** in your browser. SignFlow tracks hand and upper-body movement, ranks possible words, and adds stable predictions to a transcript.
 
-[**Live demo**](https://ashwaniyadav1037.github.io/SignFlow/) · [Model and training notes](docs/model.md)
+[**Deploy to Vercel**](https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2FashwaniYadav1037%2FSignFlow&framework=vite) · [Model and training notes](docs/model.md)
 
 ![SignFlow in demo mode with hand landmarks, ranked predictions and transcript](docs/preview.png)
 
@@ -32,7 +32,11 @@ npm ci
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000). Run `npm test` to check the model bundle or `npm run build` to create `dist/`. For GitHub Pages, select **GitHub Actions** under **Settings → Pages**. Pushes to `main` run the [deployment workflow](.github/workflows/pages.yml).
+Open [localhost:3000](http://localhost:3000). Run `npm test` to check the model bundle or `npm run build` to create `dist/`.
+
+## Deploy on Vercel
+
+Import this repository with the project root set to `./`. [Vercel configuration](vercel.json) installs dependencies with `npm ci`, builds with Vite, and serves `dist/`. No API keys are required. Once connected, pushes to `main` trigger production deployments.
 
 ## Scope and data
 
