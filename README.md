@@ -2,7 +2,7 @@
 
 Recognize **100 isolated American Sign Language (ASL) signs** in your browser. SignFlow tracks hand and upper-body movement, ranks possible words, and adds stable predictions to a transcript.
 
-[**Deploy to Vercel**](https://vercel.com/new/import?s=https%3A%2F%2Fgithub.com%2FashwaniYadav1037%2FSignFlow&framework=vite) · [Model and training notes](docs/model.md)
+[**Live demo**](https://sign-flow-seven.vercel.app/) · [Model and training notes](docs/model.md)
 
 ![SignFlow in demo mode with hand landmarks, ranked predictions and transcript](docs/preview.png)
 
