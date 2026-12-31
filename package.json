@@ -1,0 +1,22 @@
+{
+  "name": "signflow",
+  "version": "1.0.0",
+  "description": "On-device recognition of 100 isolated ASL signs with MediaPipe and a PyTorch GRU.",
+  "scripts": {
+    "test": "node --test model.test.js",
+    "build": "vite build",
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "postinstall": "node scripts/copy-wasm.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "lucide": "^1.98.0",
+    "vite": "^7.3.8"
+  },
+  "private": true
+}

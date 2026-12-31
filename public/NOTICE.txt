@@ -1,0 +1,15 @@
+WLASL landmark examples (examples.json)
+Adapted from Deuserr/WLASL100_augmented, via https://huggingface.co/datasets/Deuserr/WLASL100_augmented
+Original dataset by Dongxu Li, Cristian Rodriguez, Xin Yu and Hongdong Li.
+Word-level Deep Sign Language Recognition from Video: A New Large-scale Dataset and Methods Comparison, WACV 2020.
+https://github.com/dxli94/WLASL
+
+The landmark examples are resampled and quantized for computational use.
+By using or redistributing these data you agree to C-UDA-1.0.pdf.
+Use the data only for academic, noncommercial computational purposes.
+Redistribution requires passing on all attribution, requiring recipients to
+preserve the same attribution, and binding each recipient to the C-UDA.
+
+MediaPipe hand and pose landmarkers are provided by Google.
+https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker
+https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
